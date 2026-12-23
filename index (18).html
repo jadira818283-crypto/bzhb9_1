@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9-сынып · БЖБ №1 | Информатика және жасанды интеллект</title>
+<style>
+:root{--bg:#f3f6fb;--panel:#fff;--ink:#14253d;--dim:#53657d;--line:#d7e0eb;--blue:#174bc4;--blue2:#103991;--soft:#eaf0ff;--green:#157347;--shadow:0 4px 20px #1933590c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Arial,sans-serif}button,input,textarea,select{font:inherit}button,input,textarea,select{outline-offset:3px}button:focus-visible,a:focus-visible{outline:3px solid #769bff}.shell{max-width:960px;margin:0 auto;padding:0 20px 40px}.top{display:flex;align-items:center;gap:12px;padding:25px 0 16px;border-bottom:1px solid var(--line)}.mark{background:var(--blue2);color:white;width:45px;height:45px;border-radius:12px;display:grid;place-items:center;font-weight:800;letter-spacing:.02em;flex-shrink:0}.top-text{font-size:14px;font-weight:700;color:var(--dim)}.top-title{font-size:18px;color:var(--ink);font-weight:800}.intro{margin:26px 0 20px}.intro h1{font-size:clamp(27px,4vw,39px);margin:0 0 7px;line-height:1.15;letter-spacing:-.035em}.intro p{color:var(--dim);margin:0}.stats{display:flex;gap:10px;flex-wrap:wrap;margin:17px 0}.stat{display:flex;gap:7px;align-items:center;background:var(--soft);color:#244697;padding:7px 12px;border-radius:7px;font-size:14px;font-weight:700}.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:24px;box-shadow:var(--shadow);margin-bottom:17px}.card h2{font-size:20px;line-height:1.35;margin:0 0 17px}.fields{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px;margin:19px 0}.field label,.answer label{display:block;font-weight:650;margin-bottom:7px}.field input,.answer input,.answer textarea,.answer select,.select-box{width:100%;padding:11px 12px;border:1px solid #b9c8d9;border-radius:8px;background:white;color:var(--ink);transition:border-color .15s}.field input:focus,.answer input:focus,.answer textarea:focus,.answer select:focus,.select-box:focus{border-color:var(--blue);outline:2px solid #cbd9ff}.answer textarea{min-height:78px;resize:vertical}.answer{margin-top:18px}.answer input:disabled,.answer textarea:disabled,.select-box:disabled{background:#f3f5f8;color:#34435a}.muted{color:var(--dim);font-size:14px}.btn{border:0;border-radius:8px;cursor:pointer;background:var(--blue);color:white;font-weight:750;padding:12px 20px;min-height:46px}.btn:hover{background:var(--blue2)}.btn.secondary{background:#fff;color:var(--blue);border:1px solid #a6b8e6}.btn.secondary:hover{background:var(--soft)}.btn:disabled{opacity:.55;cursor:not-allowed}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.spacer{flex:1}.status{font-size:14px;margin-top:10px;color:var(--dim)}.sticky{position:sticky;top:0;z-index:10;background:#f3f6fbf5;padding:10px 0 13px;backdrop-filter:blur(8px)}.status-panel{display:flex;align-items:center;justify-content:space-between;gap:14px;background:white;border:1px solid var(--line);border-radius:10px;padding:12px 16px;box-shadow:var(--shadow)}.student{font-weight:750;white-space:normal;overflow-wrap:anywhere}.timer{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--blue2)}.timer.urgent{color:#b42318}.meter{height:7px;border-radius:10px;background:#e1e7f2;overflow:hidden;margin-top:9px}.meter>div{height:100%;background:var(--blue);width:0;transition:width .2s}.progress-label{font-size:13px;color:var(--dim);margin-top:5px}.task-title{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}.task-title h2{margin-bottom:10px}.points{white-space:nowrap;font-size:14px;background:var(--soft);border-radius:6px;color:#2b4a9d;font-weight:750;padding:4px 10px}.context{background:#f6f8fc;border-left:3px solid #80a0eb;padding:12px 15px;border-radius:0 7px 7px 0;margin:12px 0 18px}.context p{margin:0}.protocols{width:100%;border-collapse:collapse;margin:12px 0}.protocols th,.protocols td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}.protocols th{background:#eef2f9;color:var(--ink)}.match-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 14px}.match{display:flex;align-items:center;gap:12px}.match label{flex:1;font-weight:700}.match select{width:115px}.order-list{padding-left:1.5em;margin:10px 0}.order-list li{padding:3px 2px}.sequence{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.sequence label{font-size:14px;font-weight:650;display:block;margin-bottom:6px}.result{border:1px solid #a6d9bd;background:#effbf4;color:#134d31}.result h2{margin:0 0 8px}.result p{margin:7px 0 16px}.hidden,[hidden]{display:none!important}.rubric{width:100%;border-collapse:collapse;font-size:14px;margin-top:12px}.rubric td,.rubric th{border:1px solid var(--line);padding:9px;vertical-align:top}.rubric th{background:#eef2f9;text-align:left}.rubric .score{text-align:center;white-space:nowrap}details summary{cursor:pointer;font-weight:700}.rubric-wrap{overflow:auto}.footer-note{text-align:center;color:var(--dim);font-size:13px;margin:20px 0}.error{color:#b42318;font-size:14px;font-weight:650}.task-nav{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:10px}.task-nav a{color:var(--blue2);text-decoration:none;border:1px solid var(--line);border-radius:6px;min-width:37px;text-align:center;padding:4px 10px;background:white;font-weight:700;font-size:14px}.task-nav a.done{background:#e3f5ea;color:var(--green);border-color:#b7decb}[id^="task-"]{scroll-margin-top:155px}.actions{justify-content:flex-end}.finished-actions{margin-top:15px}.action-note{margin-top:12px;color:var(--dim)}.section-title{font-size:19px;font-weight:750}
+@media(max-width:570px){.shell{padding:0 12px 24px}.card{padding:16px}.fields{grid-template-columns:1fr}.match-grid{grid-template-columns:1fr}.sequence{grid-template-columns:repeat(2,minmax(0,1fr))}.top{padding:17px 0 13px}.protocols td,.protocols th{padding:7px;font-size:14px}.task-title h2{font-size:18px}.status-panel{padding:9px 10px}.btn{width:100%}.actions .spacer{display:none}}
+@media print{body{background:#fff}.shell{max-width:none;padding:0}.sticky,.task-nav,.actions,.finished-actions,.footer-note,#startCard,#rubricBox,.result{display:none!important}.card{box-shadow:none;break-inside:avoid}textarea{height:100px}}
+</style>
+</head>
+<body>
+<main class="shell">
+<header class="top"><div class="mark" aria-hidden="true">9</div><div><div class="top-text">Информатика және жасанды интеллект</div><div class="top-title">Бөлім бойынша жиынтық бағалау</div></div></header>
+<section class="intro">
+<h1>9-сынып. БЖБ №1</h1>
+<p>Жасанды интеллект және компьютерлік желілер</p>
+<div class="stats"><span class="stat">20 минут</span><span class="stat">5 тапсырма</span><span class="stat">15 балл</span></div>
+</section>
+<section id="startCard" class="card">
+<h2>Оқушы туралы мәлімет</h2>
+<form id="startForm">
+<div class="fields">
+<div class="field"><label for="studentName">Оқушының аты-жөні *</label><input id="studentName" maxlength="100" required autocomplete="name" placeholder="Аты-жөніңізді жазыңыз"></div>
+<div class="field"><label for="studentClass">Сыныбы *</label><input id="studentClass" maxlength="20" required placeholder="Мысалы: 9Ә"></div>
+</div>
+<p class="muted">«БЖБ-ны бастау» батырмасын басқаннан кейін уақыт есептеле бастайды. Жұмысты аяқтап, жауаптар файлын жүктеңіз.</p>
+<button class="btn" type="submit">БЖБ-ны бастау</button>
+<p class="status" id="storageNotice"></p>
+</form>
+</section>
+<div id="exam" hidden>
+<div class="sticky">
+<div class="status-panel">
+<div style="flex:1;min-width:0"><div class="student" id="studentInfo"></div><div class="meter"><div id="progressBar"></div></div><div class="progress-label" id="progressLabel"></div></div>
+<div class="timer" id="timer" role="timer" aria-label="Қалған уақыт">20:00</div>
+</div>
+<nav class="task-nav" aria-label="Тапсырмаларға өту"><span class="muted">Тапсырма:</span><a href="#task-1">1</a><a href="#task-2">2</a><a href="#task-3">3</a><a href="#task-4">4</a><a href="#task-5">5</a></nav>
+</div>
+<section id="result" class="card result" hidden aria-live="polite">
+<h2 id="resultHeading">Жұмыс аяқталды</h2>
+<p>Жауаптарыңыз дайын. Excel-де ашылатын CSV файлын жүктеп, мұғалімге жіберіңіз.</p>
+<div class="row finished-actions"><button class="btn" type="button" id="downloadBtn">Жауаптарды жүктеу (CSV)</button><button class="btn secondary" type="button" id="newBtn">Жаңа жұмыс</button></div>
+<p class="muted" id="exportStatus"></p>
+</section>
+<form id="examForm">
+<section class="card" id="task-1">
+<div class="task-title"><h2>1-тапсырма. Жасанды интеллект және қоғам</h2><span class="points">3 балл</span></div>
+<div class="context"><p><strong>Жағдаят:</strong> Мектеп оқушылардың үлгерімін талдау үшін ЖИ жүйесін енгізді. Ол тапсырмаларды ұсынады, бірақ оқушының жеке деректерін де өңдейді.</p></div>
+<div class="answer"><label for="a1">а) Осы жүйенің білім берудегі бір пайдасын жаз.</label><textarea id="a1" data-answer="a1" placeholder="Жауабыңызды жазыңыз"></textarea></div>
+<div class="answer"><label for="a2">ә) Жүйені қолданудың бір әлеуметтік немесе этикалық тәуекелін ата.</label><textarea id="a2" data-answer="a2" placeholder="Жауабыңызды жазыңыз"></textarea></div>
+<div class="answer"><label for="a3">б) Аталған тәуекелді азайтудың нақты бір жолын ұсын.</label><textarea id="a3" data-answer="a3" placeholder="Жауабыңызды жазыңыз"></textarea></div>
+</section>
+<section class="card" id="task-2">
+<div class="task-title"><h2>2-тапсырма. Желілік хаттамалар</h2><span class="points">4 балл</span></div>
+<p>Қызметін тиісті хаттамамен сәйкестендір. Әр дұрыс сәйкестік – 1 балл.</p>
+<table class="protocols"><thead><tr><th scope="col" style="width:28%">Хаттама</th><th scope="col">Қызметі</th></tr></thead><tbody>
+<tr><td>1. IP</td><td>A. Файлдарды желі арқылы тасымалдауға арналған.</td></tr>
+<tr><td>2. TCP/IP</td><td>B. Веб-сайтпен шифрланған қауіпсіз байланыс орнатады.</td></tr>
+<tr><td>3. FTP</td><td>C. Желіде құрылғыларды адрестеуге және пакеттерді бағыттауға қатысады.</td></tr>
+<tr><td>4. HTTPS</td><td>D. Желідегі деректер алмасуды ұйымдастыратын хаттамалар жиынтығы.</td></tr>
+</tbody></table>
+<div class="match-grid">
+<div class="match"><label for="b1">1. IP</label><select id="b1" class="select-box" data-answer="b1"></select></div>
+<div class="match"><label for="b2">2. TCP/IP</label><select id="b2" class="select-box" data-answer="b2"></select></div>
+<div class="match"><label for="b3">3. FTP</label><select id="b3" class="select-box" data-answer="b3"></select></div>
+<div class="match"><label for="b4">4. HTTPS</label><select id="b4" class="select-box" data-answer="b4"></select></div>
+</div>
+</section>
+<section class="card" id="task-3">
+<div class="task-title"><h2>3-тапсырма. IP-мекенжай және ішкі желі маскасы</h2><span class="points">3 балл</span></div>
+<div class="context"><p>Компьютерге <strong>192.168.10.75/26</strong> мекенжайы берілген.</p></div>
+<div class="answer"><label for="c1">а) Ішкі желі маскасын ондық нүктелі түрде жаз.</label><input id="c1" data-answer="c1" placeholder="Масканы жазыңыз" spellcheck="false" autocomplete="off"></div>
+<div class="answer"><label for="c2">ә) Осы компьютер орналасқан ішкі желінің мекенжайын анықтаңыз.</label><input id="c2" data-answer="c2" placeholder="Желі мекенжайын жазыңыз" spellcheck="false" autocomplete="off"></div>
+<div class="answer"><label for="c3">б) 192.168.10.100/26 мекенжайлы компьютер сол ішкі желіге жата ма?</label><select id="c3" data-answer="c3"><option value="">Таңдаңыз</option><option>Иә</option><option>Жоқ</option></select></div>
+</section>
+<section class="card" id="task-4">
+<div class="task-title"><h2>4-тапсырма. DNS жүйесінің жұмысы</h2><span class="points">2 балл</span></div>
+<p>Браузерге <strong>www.example.com</strong> енгізілгендегі әрекеттерді дұрыс ретпен орналастырыңыз.</p>
+<ol class="order-list" type="A">
+<li>Браузер IP-мекенжай арқылы серверге сұраныс жібереді.</li>
+<li>DNS сервері доменге сәйкес IP-мекенжайды қайтарады.</li>
+<li>Пайдаланушы браузерге домен атауын енгізеді.</li>
+<li>Доменнің IP-мекенжайын анықтау үшін DNS сұранысы жасалады.</li>
+</ol>
+<div class="sequence">
+<div><label for="d1">1-қадам</label><select class="select-box" id="d1" data-answer="d1"></select></div>
+<div><label for="d2">2-қадам</label><select class="select-box" id="d2" data-answer="d2"></select></div>
+<div><label for="d3">3-қадам</label><select class="select-box" id="d3" data-answer="d3"></select></div>
+<div><label for="d4">4-қадам</label><select class="select-box" id="d4" data-answer="d4"></select></div>
+</div>
+</section>
+<section class="card" id="task-5">
+<div class="task-title"><h2>5-тапсырма. Желінің өткізу қабілеті</h2><span class="points">3 балл</span></div>
+<div class="context"><p>120 МБ файл 24 Мбит/с жылдамдықтағы желі арқылы жіберіледі. Есептеуде 1 байт = 8 бит деп ал.</p></div>
+<div class="answer"><label for="e1">а) Файл көлемін мегабитке айналдыр.</label><textarea id="e1" data-answer="e1" placeholder="Есептеу жолы мен жауабын жазыңыз"></textarea></div>
+<div class="answer"><label for="e2">ә) Файлдың берілу уақытын есепте.</label><textarea id="e2" data-answer="e2" placeholder="Есептеу жолы мен жауабын жазыңыз"></textarea></div>
+<div class="answer"><label for="e3">б) Желі жылдамдығы 48 Мбит/с болса, файлды беру уақыты қандай болады?</label><textarea id="e3" data-answer="e3" placeholder="Есептеу жолы мен жауабын жазыңыз"></textarea></div>
+</section>
+<div class="card" id="rubricBox">
+<details>
+<summary>Бағалау критерийлері және дескрипторлар (15 балл)</summary>
+<div class="rubric-wrap" id="rubricTable"></div>
+</details>
+</div>
+<div class="card" id="submitCard">
+<div class="row actions"><div class="spacer"></div><button type="button" class="btn secondary" id="draftBtn">Жауаптарды сақтау</button><button type="submit" class="btn" id="submitBtn">Жұмысты аяқтау</button></div>
+<div class="action-note muted" id="draftStatus" role="status">Жауаптар осы браузерде автоматты түрде сақталады.</div>
+</div>
+</form>
+</div>
+<p class="footer-note">9-сынып · БЖБ №1 · Информатика және жасанды интеллект</p>
+</main>
+<script>
+"use strict";
+const KEY="bjb9-1-2026-v1";
+const $=id=>document.getElementById(id);
+const fields=[...document.querySelectorAll("[data-answer]")];
+const letters=["A","B","C","D"];
+for(const id of ["b1","b2","b3","b4","d1","d2","d3","d4"]){
+ const select=$(id);
+ select.add(new Option("Таңдаңыз",""));
+ letters.forEach(x=>select.add(new Option(x,x)));
+}
+const rubric=[
+ ["ЖИ қолданылуының салдарын талдайды","a1","ЖИ жүйесінің білім берудегі нақты пайдасын атайды"],
+ ["","a2","Бір әлеуметтік немесе этикалық тәуекелді анықтайды"],
+ ["","a3","Тәуекелді азайтудың нақты жолын ұсынады"],
+ ["Желілік хаттамалардың қызметін ажыратады","b1","IP хаттамасының қызметін дұрыс сәйкестендіреді"],
+ ["","b2","TCP/IP хаттамалар жиынтығын дұрыс сәйкестендіреді"],
+ ["","b3","FTP қызметін дұрыс сәйкестендіреді"],
+ ["","b4","HTTPS қызметін дұрыс сәйкестендіреді"],
+ ["IP-мекенжай мен маска бойынша желіні анықтайды","c1","/26 маскасын ондық нүктелі түрде жазады"],
+ ["","c2","Ішкі желінің мекенжайын дұрыс анықтайды"],
+ ["","c3","Екінші IP-мекенжайдың сол желіге жататынын дұрыс көрсетеді"],
+ ["DNS жұмысының ретін түсіндіреді","d1,d2","Домен енгізу мен DNS сұранысының ретін дұрыс қояды"],
+ ["","d3,d4","DNS жауабы мен серверге сұраныстың ретін дұрыс қояды"],
+ ["Өткізу жылдамдығына есеп шығарады","e1","Файл көлемін мегабитке дұрыс айналдырады"],
+ ["","e2","24 Мбит/с үшін беру уақытын дұрыс есептейді"],
+ ["","e3","48 Мбит/с үшін беру уақытын дұрыс есептейді"]
+];
+let state=null, timerId=null, storageOk=true;
+function store(){try{localStorage.setItem(KEY,JSON.stringify(state));storageOk=true;return true}catch(e){storageOk=false;return false}}
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY)||"null");if(s&&typeof s.name==="string"&&typeof s.className==="string"&&Number.isFinite(s.deadline)&&s.answers&&typeof s.answers==="object")return s;}catch(e){storageOk=false}return null}
+function rubrics(){
+ const table=document.createElement("table");table.className="rubric";
+ const head=table.createTHead().insertRow();["Бағалау критерийі","Дескриптор","Балл"].forEach(x=>{const h=document.createElement("th");h.textContent=x;head.appendChild(h)});
+ const body=table.createTBody();
+ rubric.forEach(([criterion,key,desc],index)=>{const row=body.insertRow();if(criterion){let n=1;while(index+n<rubric.length&&!rubric[index+n][0])n++;const c=row.insertCell();c.textContent=criterion;c.rowSpan=n;}row.insertCell().textContent=desc;const score=row.insertCell();score.className="score";score.textContent="1";});
+ const last=body.insertRow();const label=last.insertCell();label.colSpan=2;label.innerHTML="<strong>Барлығы</strong>";const total=last.insertCell();total.className="score";total.innerHTML="<strong>15</strong>";$("rubricTable").append(table)
+}
+function snapshot(){if(!state||state.finished)return;for(const f of fields)state.answers[f.dataset.answer]=f.value;store();}
+function progress(){
+ const groups=[["a1","a2","a3"],["b1","b2","b3","b4"],["c1","c2","c3"],["d1","d2","d3","d4"],["e1","e2","e3"]];
+ let completed=0;groups.forEach((group,i)=>{const all=group.every(k=>String(state.answers[k]||"").trim());if(all)completed++;document.querySelector('.task-nav a[href="#task-'+(i+1)+'"]').classList.toggle("done",all)});
+ const filled=fields.filter(f=>String(state.answers[f.dataset.answer]||"").trim()).length;
+ $("progressBar").style.width=(100*filled/fields.length)+"%";
+ $("progressLabel").textContent=completed+" / 5 тапсырма толық орындалды";
+}
+function tick(){if(!state||state.finished)return;const left=Math.max(0,Math.ceil((state.deadline-Date.now())/1000));$("timer").textContent=String(Math.floor(left/60)).padStart(2,"0")+":"+String(left%60).padStart(2,"0");$("timer").classList.toggle("urgent",left<=120);if(left===0)finish(true);}
+function show(){
+ $("startCard").hidden=true;$("exam").hidden=false;
+ $("studentInfo").textContent=state.name+" · "+state.className;
+ fields.forEach(f=>{f.value=state.answers[f.dataset.answer]||"";f.disabled=!!state.finished});
+ progress();
+ $("result").hidden=!state.finished;$("submitCard").hidden=!!state.finished;
+ if(state.finished){clearInterval(timerId);$("timer").textContent="Аяқталды";$("timer").classList.remove("urgent");$("resultHeading").textContent=state.timeout?"Уақыт аяқталды. Жұмыс сақталды.":"Жұмыс аяқталды";}
+ else{clearInterval(timerId);tick();if(!state.finished)timerId=setInterval(tick,500);}
+}
+function finish(timeout=false){if(!state||state.finished)return;snapshot();state.finished=true;state.timeout=timeout;state.finishedAt=new Date().toISOString();store();show();window.scrollTo({top:0,behavior:"smooth"});}
+$("startForm").addEventListener("submit",event=>{
+ event.preventDefault();const name=$("studentName").value.trim(), className=$("studentClass").value.trim();
+ if(!name||!className){$("storageNotice").textContent="Аты-жөніңіз бен сыныбыңызды толтырыңыз.";return}
+ state={name,className,startedAt:new Date().toISOString(),deadline:Date.now()+20*60*1000,answers:{},finished:false};
+ for(const f of fields)state.answers[f.dataset.answer]="";
+ store();show();window.scrollTo({top:0,behavior:"smooth"});
+ if(!storageOk)$("draftStatus").textContent="Браузерде сақтау қолжетімсіз. Бетті жаппай, соңында CSV файлын жүктеңіз.";
+});
+fields.forEach(f=>{f.addEventListener("input",()=>{if(!state||state.finished)return;snapshot();progress()});f.addEventListener("change",()=>{if(!state||state.finished)return;snapshot();progress()})});
+$("draftBtn").addEventListener("click",()=>{snapshot();$("draftStatus").textContent=storageOk?"Жауаптар сақталды.":"Сақтау қолжетімсіз. Жауаптарды жоғалтпау үшін бетті жаппаңыз."});
+$("examForm").addEventListener("submit",e=>{e.preventDefault();if(!state||state.finished)return;snapshot();const missing=fields.filter(f=>!String(state.answers[f.dataset.answer]||"").trim()).length;const msg=missing?"Толтырылмаған "+missing+" жауап бар. Жұмысты аяқтайсыз ба?":"Жұмысты аяқтағаннан кейін жауаптарды өзгерте алмайсыз. Аяқтайсыз ба?";if(confirm(msg))finish(false)});
+function cell(value){let line=String(value??"");if(/^\s*[=+\-@]/.test(line)||/^[\t\r]/.test(line))line="'"+line;return '"'+line.replace(/"/g,'""')+'"'}
+function csv(){
+ const labels={a1:"1а",a2:"1ә",a3:"1б",b1:"2.1 IP",b2:"2.2 TCP/IP",b3:"2.3 FTP",b4:"2.4 HTTPS",c1:"3а",c2:"3ә",c3:"3б","d1,d2":"4 (1–2-қадам)","d3,d4":"4 (3–4-қадам)",e1:"5а",e2:"5ә",e3:"5б"};
+ const rows=[["Оқушының аты-жөні","Сыныбы","Аяқтаған уақыты","Тапсырма","Бағалау критерийі","Дескриптор","Оқушының жауабы","Максималды балл","Қойылған балл"]];
+ let criterion="";
+ const date=new Date(state.finishedAt).toLocaleString("kk-KZ");
+ for(const [c,key,desc] of rubric){
+  if(c)criterion=c;
+  const keys=key.split(",");
+  const response=keys.map(k=>String(state.answers[k]||"")).join(" → ");
+  rows.push([state.name,state.className,date,labels[key],criterion,desc,response,1,""]);
+ }
+ rows.push(["","","","","","Барлығы","",15,""]);
+ return "\ufeff"+rows.map(row=>row.map(cell).join(";")).join("\r\n");
+}
+function download(){if(!state||!state.finished)return;const blob=new Blob([csv()],{type:"text/csv;charset=utf-8"});const url=URL.createObjectURL(blob);const link=document.createElement("a");const safe=s=>s.replace(/[\/\\:*?"<>|\u0000-\u001f]/g,"_").trim().replace(/\s+/g,"_").slice(0,70);link.href=url;link.download="BJB_9_1_"+safe(state.className)+"_"+safe(state.name)+".csv";document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);$("exportStatus").textContent="CSV файлын жүктеу басталды. Жүктелген файлды мұғалімге жіберіңіз.";}
+$("downloadBtn").addEventListener("click",download);
+$("newBtn").addEventListener("click",()=>{
+ if(!confirm("Алдыңғы жауаптар осы браузерден өшіріледі. Алдымен CSV файлын жүктеп алғаныңызға көз жеткізіңіз. Жаңа жұмыс бастайсыз ба?"))return;
+ clearInterval(timerId);try{localStorage.removeItem(KEY)}catch(e){}state=null;fields.forEach(f=>{f.value="";f.disabled=false});$("studentName").value="";$("studentClass").value="";$("exportStatus").textContent="";$("exam").hidden=true;$("startCard").hidden=false;window.scrollTo({top:0,behavior:"smooth"});
+});
+window.addEventListener("pagehide",()=>{if(state&&!state.finished)snapshot()});
+rubrics();state=load();if(state)show();else if(!storageOk)$("storageNotice").textContent="Браузерде автоматты сақтау қолжетімсіз. Жұмысты аяқтағанша бетті жаппаңыз.";
+</script>
+</body>
+</html>
